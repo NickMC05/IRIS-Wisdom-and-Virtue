@@ -73,3 +73,30 @@ Plugins/*/Intermediate/*
 # Cache files for the editor to use
 DerivedDataCache/*
 /Export
+
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+
+# Logs
+*.log
+
+# Videos
+Content/Movies/
+Content/Video/
+
+# Vault cache
+Content/ImportedAssets/VaultCache/
+
+# Large files
+*.mp4
+*.mov
+*.avi
+*.zip
